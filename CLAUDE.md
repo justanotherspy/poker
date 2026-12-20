@@ -32,7 +32,7 @@
 | `make semgrep` | Run semgrep (community edition, `--config auto`) |
 | `make check` | lint + typecheck + semgrep + test + frontend-typecheck + frontend-build |
 | `make frontend-install` | `bun install --frozen-lockfile` in `frontend/` |
-| `make frontend-typecheck` | Run `tsc --noEmit` in `frontend/` |
+| `make frontend-typecheck` | Run `bun check` (Bun's built-in TypeScript checker) in `frontend/` |
 | `make frontend-build` | Build Next.js static export into `src/poker/static/` |
 | `make frontend-dev` | Start Next.js dev server on :3000 |
 | `make docker-build` | Build Docker image `claude-poker` |
